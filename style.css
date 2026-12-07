@@ -198,7 +198,7 @@ button {
     text-align: center;
 }
 
-@media (max-width:400px) {
+@media (max-width:500px) {
     #hero-section {
         background-image: linear-gradient(rgb(0, 0, 0), 
         rgb(0, 0, 0)), url(img/backgroundimage.jpg);
@@ -371,7 +371,7 @@ button {
     padding-right: 10px;
 }
 
-@media (max-width:400px) {
+@media (max-width:500px) {
     .section3 {
         height: auto;
         margin: auto;
@@ -497,7 +497,7 @@ button {
     text-align: center;
 }
 
-@media (max-width:400px) {
+@media (max-width:500px) {
     .section5 {
     background-image: url(https://d23yw4k24ca21h.cloudfront.net/assets/home/studio-2112-9a039fbb0277d8b453a11b47d79a4031f84c4f271d386620b79081533b29543e.jpg);
     text-align: center;
@@ -653,7 +653,7 @@ article {
     list-style-type: '+';
 }
 
-@media (max-width:400px) {
+@media (max-width:500px) {
     .section7 {
         height: auto;
         margin: auto;
