@@ -600,7 +600,7 @@ article {
     font-family: 'Montserrat';
 }
 
-@media (max-width:400px) {
+@media (max-width:500px) {
     .section6 {
         height: auto;
         margin: auto;
